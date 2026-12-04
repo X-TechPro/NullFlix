@@ -486,12 +486,12 @@ export default function SettingsDialog({ isOpen, onClose }: SettingsDialogProps)
                     <p className="text-xs text-slate-400">
                       Get a free API key at{" "}
                       <a
-                        href="https://browseless.io/"
+                        href="https://browserless.io/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-sky-400 hover:underline"
                       >
-                        browseless.io
+                        browserless.io
                       </a>
                     </p>
                     <div className="p-3 bg-sky-500/10 border border-sky-500/30 rounded-xl text-xs text-sky-200 flex gap-2 items-start mt-2">
